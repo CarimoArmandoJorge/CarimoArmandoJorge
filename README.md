@@ -55,4 +55,4 @@ AWS · Terraform · Kubernetes · Docker · CI/CD
 
  ## <span style="color:#00A8E8"> Connect</span>
 
-[LinkedIn](www.linkedin.com/in/carimo-armando-jorge-8295772b3)
+[LinkedIn][www.linkedin.com/in/carimo-armando-jorge-8295772b3]
